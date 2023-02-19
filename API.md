@@ -1,8 +1,7 @@
-# API
-## Entity diagram
+# Entity diagram
 ![Szakdolgozat](https://user-images.githubusercontent.com/44240562/219971468-952ed811-8206-4844-bedc-559eaf67b2fd.jpg)
 
-## Example JSON
+# Example JSON
 ```json
 {
   "id": "8357a837-bde0-45da-b756-79971ad1aca2",
