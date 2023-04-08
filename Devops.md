@@ -1,4 +1,12 @@
+## Secret in API
+https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-6.0&tabs=windows
 
+secret:
+https://itbackyard.com/how-to-manage-secrets-in-net-locally-and-on-github/
+```sh
+dotnet user-secrets init
+dotnet user-secrets set connection_string "***"
+```
 
 ## Consequences:
 on azure api I had to add connection string to "application settings", not to the "connection strings" tab:
